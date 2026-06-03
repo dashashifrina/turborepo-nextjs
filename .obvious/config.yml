@@ -1,0 +1,28 @@
+branches:
+  defaultBase: main
+  release:
+    enabled: false
+    pattern: release/*
+    base: main
+
+pr:
+  merge:
+    method: squash
+
+# TODO: Set preview environments when staging/preview deployments are configured
+# preview:
+#   primaryEnvironment: staging
+#   environments:
+#     staging:
+#       urlTemplate: https://pr-{prNumber}-staging.example.com
+#       backendBaseUrl: https://api.stage.example.com
+#   deploy:
+#     pollIntervalSeconds: 30
+#     timeoutMinutes: 10
+
+# TODO: Set Slack channel for merge announcements
+# notifications:
+#   slack:
+#     mergeAnnouncements:
+#       channelId: ''
+#       channelName: ''
